@@ -47,3 +47,7 @@ Using all-normal traffic as the baseline:
 - All-autonomous traffic: Travel time decreases by 32.13%.
   
 Compared with mixed traffic, all-autonomous traffic reduces travel time by another 14.00%.
+
+## Representation
+
+![Connected and Automated Vehicles in Roadway VR](CAVs.png)
