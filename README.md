@@ -16,3 +16,22 @@ Acceleration: 1.0 m/s²
 Deceleration: 2.0 m/s²
 Reaction time (tau): 1.5 s
 Lane-changing model: LC2013
+
+# SUMO Driver State Model parameters
+1. Driver State Device: has.driverState.device = true – Enables the driver state model for the vehicle.
+
+2. Maximum Reaction Time: maximalReactionTime = 0.5 – Sets the maximum driver reaction time to 0.5 seconds.
+
+3. Initial Awareness: initialAwareness = 1.1 – Defines the driver's initial awareness level.
+
+4. Error Time Scale Coefficient: errorTimeScaleCoefficient = 100 – Controls the time scale of driver-state errors.
+
+5. Error Noise Intensity Coefficient: errorNoiseIntensityCoefficient = 0.5 – Controls the intensity of random perception errors.
+
+6. Speed Difference Error Coefficient: speedDifferenceErrorCoefficient = 2 – Represents errors in perceiving relative speed differences between vehicles.
+
+7. Headway Error Coefficient: headwayErrorCoefficient = 2 – Represents errors in perceiving the following distance between vehicles.
+
+8. Speed Difference Change Perception Threshold: speedDifferenceChangePerceptionThreshold = 0.5 – Defines the threshold for detecting changes in relative speed.
+
+9. Headway Change Perception Threshold: headwayChangePerceptionThreshold = 0.5 – Defines the threshold for detecting changes in following distance.
