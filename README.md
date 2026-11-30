@@ -35,3 +35,15 @@ Lane-changing model: LC2013
 8. Speed Difference Change Perception Threshold: speedDifferenceChangePerceptionThreshold = 0.5 – Defines the threshold for detecting changes in relative speed.
 
 9. Headway Change Perception Threshold: headwayChangePerceptionThreshold = 0.5 – Defines the threshold for detecting changes in following distance.
+    
+# Travel time comparison
+1. Mixed traffic (CAV + Normal): 294.78 seconds
+2. All-autonomous traffic (100% CAV): 253.50 seconds
+3. All-normal traffic (100% human-driven): 373.52 seconds
+   
+# Performance improvement
+Using all-normal traffic as the baseline:
+- Mixed traffic: Travel time decreases by 21.08%.
+- All-autonomous traffic: Travel time decreases by 32.13%.
+  
+Compared with mixed traffic, all-autonomous traffic reduces travel time by another 14.00%.
