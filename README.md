@@ -2,7 +2,7 @@
 I simulated mixed traffic consisting of conventional human-driven vehicles and Connected and Automated Vehicle (CAV) in SUMO. Using TraCI and Python, I evaluated three CAV penetration scenarios (0%, 50%, and 100%) to compare average vehicle travel times.
 # Parameters
 1. CAV 
-Car-following model: CAV
+Car-following model: CACC
 Minimum gap: 1.50 m
 Acceleration: 2.9 m/s²
 Deceleration: 7.5 m/s²
