@@ -1,8 +1,8 @@
 # Mixed-Autonomous Traffic with TraCL
-I simulated mixed traffic consisting of conventional human-driven vehicles and CACC-equipped autonomous vehicles in SUMO. Using TraCI and Python, I evaluated three CACC penetration scenarios (0%, 50%, and 100%) to compare average vehicle travel times.
+I simulated mixed traffic consisting of conventional human-driven vehicles and Connected and Automated Vehicle (CAV) in SUMO. Using TraCI and Python, I evaluated three CAV penetration scenarios (0%, 50%, and 100%) to compare average vehicle travel times.
 # Parameters
 1. CAV 
-Car-following model: CACC
+Car-following model: CAV
 Minimum gap: 1.50 m
 Acceleration: 2.9 m/s²
 Deceleration: 7.5 m/s²
